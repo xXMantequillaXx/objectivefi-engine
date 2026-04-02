@@ -72,3 +72,44 @@ htmlcov/
 .coverage.*
 coverage.xml
 *.cover
+
+# ═══════════════════════════════════════════════════════════════════
+# PERSONAL / NON-FUNCTIONAL DOCUMENTS
+# These are local notes, integration plans, and personal summaries
+# not needed for the public repository
+# ═══════════════════════════════════════════════════════════════════
+
+# Integration docs (personal projects)
+docs/*_INTEGRATION.md
+docs/ANXIETY_INTEGRATION.md
+docs/OGISTI_INTEGRATION.md
+
+# Project summaries and status (personal tracking)
+docs/PROJECT_SUMMARY.md
+docs/PULL_SUMMARY.md
+docs/STATUS.md
+docs/LATEST_REPORT_SAMPLE.md
+docs/SPECIALIZED_ENGINE_SUMMARY.md
+docs/MARKET_DATA_SUMMARY.md
+
+# Implementation plans (internal)
+docs/IMPLEMENTATION_PLAN.md
+
+# Setup helpers (local use only)
+GITHUB_SETUP.md
+REPO_CLEANUP_SUMMARY.md
+READY_TO_PUSH.md
+PUSH_TO_GITHUB.sh
+
+# Local test files
+test_free_providers.py
+*.local.md
+*_personal.md
+*_private.md
+
+# Temporary files
+*.tmp
+*.bak
+*.old
+TODO.md
+NOTES.md
